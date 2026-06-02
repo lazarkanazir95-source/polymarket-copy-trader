@@ -1,0 +1,5 @@
+node_modules/
+copier-state.json
+server-out.txt
+server-err.txt
+*.xlsx
