@@ -12,7 +12,7 @@ const path       = require('path');
 const httpsAgent = new https.Agent({ rejectUnauthorized: false });
 
 const app  = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 const THIRTY_DAYS_AGO = () => Math.floor(Date.now() / 1000) - 30 * 24 * 60 * 60;
 
